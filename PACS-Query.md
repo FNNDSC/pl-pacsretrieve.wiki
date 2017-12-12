@@ -47,12 +47,12 @@ Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a qu
 pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
                       --PatientID 4197037     \
                       --PACSservice bch       \
-                      --pfurlQuiet            \                             
+                      --pfurlQuiet            \
                       --seriesSummaryKeys     \
- "StudyDate,PatientID,PatientAge,PatientSex,ModalitiesInStudy,StudyDescription,SeriesDescription,NumberOfSeriesRelatedInstances,QueryRetrieveLevel"  \
+"StudyDate,PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances"  \
                       --seriesSummaryFile seriesSummary.txt \
                       --studySummaryKeys \
-"StudyDate,PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription,SeriesDescription,QueryRetrieveLevel"                         \ 
+"StudyDate,PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription" \ 
                       --studySummaryFile studySummary.txt \
                       --resultFile results.json           \
                       --numberOfHitsFile hits.txt         \
