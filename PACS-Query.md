@@ -50,10 +50,10 @@ pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
                       --pfurlQuiet            \
                       --serviceCallQuiet      \
                       --seriesSummaryKeys     \
-"StudyDate,PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances,SeriesInstanceUID,StudyInstanceUID"  \
+"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances,SeriesInstanceUID,StudyInstanceUID"  \
                       --seriesSummaryFile seriesSummary.txt \
                       --studySummaryKeys \
-"StudyDate,PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription,StudyInstanceUID" \
+"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription,StudyInstanceUID" \
                       --studySummaryFile studySummary.txt \
                       --resultFile results.json           \
                       --numberOfHitsFile hits.txt         \
