@@ -45,7 +45,7 @@ Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a qu
 
 ```
 pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
-                      --PatientID 4197037,4413979,4413054     \
+                      --PatientID 4197037,4413943,4413054     \
                       --PACSservice bch       \
                       --pfurlQuiet            \
                       --serviceCallQuiet .    \
