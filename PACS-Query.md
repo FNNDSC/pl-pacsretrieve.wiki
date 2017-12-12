@@ -52,7 +52,7 @@ pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
 "StudyDate,PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances"  \
                       --seriesSummaryFile seriesSummary.txt \
                       --studySummaryKeys \
-"StudyDate,PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription" \ 
+"StudyDate,PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription" \
                       --studySummaryFile studySummary.txt \
                       --resultFile results.json           \
                       --numberOfHitsFile hits.txt         \
