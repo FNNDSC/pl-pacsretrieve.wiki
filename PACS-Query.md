@@ -48,6 +48,7 @@ pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
                       --PatientID 4197037,4413979,4413054     \
                       --PACSservice bch       \
                       --pfurlQuiet            \
+                      --serviceCallQuiet .    \
                       --seriesSummaryKeys     \
 "StudyDate,PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances,SeriesInstanceUID,StudyInstanceUID"  \
                       --seriesSummaryFile seriesSummary.txt \
