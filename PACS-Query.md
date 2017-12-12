@@ -44,8 +44,8 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
 Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a query on a given subject entails calling
 
 ```
-pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
-                      --PatientID 4197037     \
+pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \\
+                      --PatientID 4197037     \\
                       --PACSservice bch       \
                       --pfurlQuiet            \
                       --seriesSummaryKeys     \
