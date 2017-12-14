@@ -36,7 +36,7 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
         "aec": "FNNDSC-CHRIS",
         "server_port": "104"
     },
-    "bch" : {
+    "bchdev" : {
         "server_ip": "134.174.12.21",
         "aet": "FNNDSC-CHRISDEV",
         "aet_listener": "FNNDSC-CHRISDEV",
@@ -51,7 +51,22 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
 Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a retrieve on a given subject entails calling
 
 ```
-34
+```
+pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
+                      --PatientID 4197037,4413943,4413054     \
+                      --PACSservice bchdev    \
+                      --pfurlQuiet            \
+                      --serviceCallQuiet      \
+                      --seriesSummaryKeys     \
+"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances,SeriesInstanceUID,StudyInstanceUID"  \
+                      --seriesSummaryFile seriesSummary.txt \
+                      --studySummaryKeys \
+"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription,StudyInstanceUID" \
+                      --studySummaryFile studySummary.txt \
+                      --resultFile results.json           \
+                      --numberOfHitsFile hits.txt         \
+                      --action query                      \
+                      /tmp/query /tmp/query
 ```
 _--30--_
 
