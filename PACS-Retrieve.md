@@ -44,21 +44,7 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
 Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a retrieve on a given subject entails calling
 
 ```
-pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
-                      --PatientID 4197037,4413943,4413054     \
-                      --PACSservice bch       \
-                      --pfurlQuiet            \
-                      --serviceCallQuiet      \
-                      --seriesSummaryKeys     \
-"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,ModalitiesInStudy,SeriesDescription,NumberOfSeriesRelatedInstances,SeriesInstanceUID,StudyInstanceUID"  \
-                      --seriesSummaryFile seriesSummary.txt \
-                      --studySummaryKeys \
-"StudyDate,PatientID,md5_PatientID,PatientAge,PatientSex,PerformedStationAETitle,StudyDescription,StudyInstanceUID" \
-                      --studySummaryFile studySummary.txt \
-                      --resultFile results.json           \
-                      --numberOfHitsFile hits.txt         \
-                      --action query                      \
-                      /tmp/query /tmp/query
+34
 ```
 _--30--_
 
