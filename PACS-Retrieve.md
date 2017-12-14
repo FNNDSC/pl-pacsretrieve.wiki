@@ -35,6 +35,13 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
         "aet_listener": "FNNDSC-CHRIS",
         "aec": "FNNDSC-CHRIS",
         "server_port": "104"
+    },
+    "bch" : {
+        "server_ip": "134.174.12.21",
+        "aet": "FNNDSC-CHRISDEV",
+        "aet_listener": "FNNDSC-CHRISDEV",
+        "aec": "FNNDSC-CHRIS",
+        "server_port": "104"
     }
 }'
 ```
