@@ -67,6 +67,19 @@ pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
                       --action query                      \
                       /tmp/query /tmp/query
 ```
+
+```
+./pacsretrieve.py       --pfdcm ${HOST_IP}:5015             \
+                        --PACSservice bchdev                \
+                        --pfurlQuiet                        \
+                        --serviceCallQuiet                  \
+                        --action retrieve                   \
+                        --priorHitsTable results.json       \
+                        --pullSpec                          \
+4197037:series:SeriesDescription:T1,T2/4413943:series:indexList:1,2,3,4,5/4413054:series:Description:DTI \
+                        /tmp/query /tmp/data
+```
+
 _--30--_
 
 
