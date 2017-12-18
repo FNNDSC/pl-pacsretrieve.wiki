@@ -48,7 +48,7 @@ pfdcm --forever --httpResponse --startlistener --setPACS '{
  
 # Running an actual PACS Retrieve
 
-Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a retrieve on a given subject entails calling
+Assuming that `pfdcm` is setup and that the `HOST_IP` env var has been set, a query can be performed with
 
 ```
 pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
@@ -67,6 +67,8 @@ pacsretrieve.py       --pfdcm ${HOST_IP}:5015 \
                       --action query                      \
                       /tmp/query /tmp/query
 ```
+
+followed by a retrieve
 
 ```
 ./pacsretrieve.py       --pfdcm ${HOST_IP}:5015             \
